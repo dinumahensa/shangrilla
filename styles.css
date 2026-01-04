@@ -1,0 +1,139 @@
+ /* CSS Styling: Blue and White Shades */
+ :root {
+    --primary-blue: #005A93; /* Deep Blue for headings/accents */
+    --secondary-blue: #e6f0ff; /* Light Blue for background/cards */
+    --text-dark: #333;
+    --text-light: #fff;
+    --button-hover: #003366;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9; /* Off-white/light gray background */
+    color: var(--text-dark);
+}
+
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url("img/background\ image.jpg");
+    background-size: 100%;
+    color: var(--text-light);
+    padding: 100px 50px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0 0 5px 0;
+    font-size: 2.5em;
+}
+
+header p {
+    font-size: 1.1em;
+}
+
+/* Combo Card Layout */
+#combo-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.combo-card {
+    background-color: var(--secondary-blue);
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.combo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.combo-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 3px solid var(--primary-blue);
+    /* Placeholder for missing images */
+    background-color: #ccc; 
+    color: var(--primary-blue);
+    font-size: 14px;
+    text-align: center;
+    line-height: 200px;
+    font-weight: 600;
+}
+
+.combo-card h2 {
+    color: var(--primary-blue);
+    margin-top: 0;
+    font-size: 1.6em;
+    text-align: center;
+}
+
+.description {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.components {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.components li {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    border-left: 4px solid var(--primary-blue);
+    font-size: 0.9em;
+}
+
+.price {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 15px;
+}
+
+/* Order Button Styling */
+.order-btn {
+    background-color: var(--primary-blue);
+    color: var(--text-light);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 76, 153, 0.3);
+    width: 90%;
+    margin-top: auto;
+}
+
+
+footer {
+    background-color: var(--primary-blue);
+    color: var(--text-light);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
